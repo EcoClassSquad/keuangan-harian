@@ -1,0 +1,12 @@
+li a:hover {
+    color: #fff; /* Warna teks tetap putih */
+    background-color: #6a5af9; /* Ubah background menjadi biru keunguan */
+    border-radius: 5px; /* Buat sudut sedikit melengkung */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Efek bayangan */
+    transform: scale(1.05); /* Perbesar sedikit saat di-hover */
+    transition: all 0.3s ease; /* Transisi halus untuk semua efek */
+}
+
+li a:active {
+    font-size: large;
+}
